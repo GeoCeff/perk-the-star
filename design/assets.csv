@@ -1,0 +1,9 @@
+id,role,type,description,size/ratio,style line ref,source
+menu_nebula,Main menu and overlay backdrop,static background,Existing assets/sprites/backgrounds/menu_nebula.png,viewport cover,Perk the Star existing dark sci-fi operations-console direction,reference_media[0]
+battle_nebula,Gameplay battlefield backdrop,static background,Existing assets/sprites/backgrounds/battle_nebula_hq.png,viewport cover,Perk the Star existing dark sci-fi operations-console direction,reference_media[1]
+mode_icons,Defense-mode navigation,UI icon set,Existing assets/ui/icons/icon_mode_*.png,square icons,Perk the Star existing dark sci-fi operations-console direction,reference_media[2]
+tower_sprites,Tower bay and orbital units,sprite set,Existing assets/sprites/clean/towers/*.png,small transparent sprites,Perk the Star existing dark sci-fi operations-console direction,reference_media[3]
+enemy_sprites,Wave Intel and battlefield threats,animated sprite frames,Existing assets/sprites/clean/enemies_optimized/*.png,small transparent sprites,Perk the Star existing dark sci-fi operations-console direction,reference_media[4]
+tech_tier_icons,Research-map nodes,UI icon set,Existing assets/ui/tech_tiers/*.png,square icons,Perk the Star existing dark sci-fi operations-console direction,reference_media[5]
+achievement_emblems,Achievement medal faces,vector icon strip,Existing assets/ui/icons/achievement_emblems.svg,768x64 strip,Perk the Star existing dark sci-fi operations-console direction,reference_media[6]
+ui_fonts,Display and body typography,font pair,Existing Kenney Future and Electrolize font assets,display and body text,Perk the Star existing dark sci-fi operations-console direction,reference_media[7]
